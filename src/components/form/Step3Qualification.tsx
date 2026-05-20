@@ -41,7 +41,7 @@ export function Step3Qualification() {
         {/* Áreas de IA */}
         <div>
           <FieldLabel htmlFor="areas">
-            ¿En qué área querés implementar IA? (podés elegir varias)
+            ¿En qué área quieres implementar IA? (puedes elegir varias)
           </FieldLabel>
           <CustomCheckboxGroup name="areas" options={AREA_OPTIONS} />
           <FieldError message={errors.areas?.message as string} />
@@ -59,7 +59,7 @@ export function Step3Qualification() {
         {/* Contexto adicional (opcional) */}
         <div>
           <FieldLabel htmlFor="context">
-            Contanos brevemente tu situación o desafío principal (opcional)
+            Cuéntanos brevemente tu situación o desafío principal (opcional)
           </FieldLabel>
           <textarea
             id="context"

@@ -13,7 +13,7 @@ export function Step2Business() {
   return (
     <div>
       <h2 className="mb-2 text-2xl font-bold md:text-3xl">
-        Contanos sobre tu negocio
+        Cuéntanos sobre tu negocio
       </h2>
       <p className="mb-8 text-text-muted">
         Necesitamos entender un poco el contexto.

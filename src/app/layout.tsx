@@ -12,11 +12,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nexumai.online"),
-  title: "Agendá tu Diagnóstico Estratégico | Nexum AI",
+  title: "Agenda tu Diagnóstico Estratégico | Nexum AI",
   description:
     "Llamada gratuita de 45 minutos con el equipo de Nexum AI para descubrir cómo implementar IA en tu negocio. Para empresarios y dueños de negocio en Latinoamérica.",
   openGraph: {
-    title: "Agendá tu Diagnóstico Estratégico | Nexum AI",
+    title: "Agenda tu Diagnóstico Estratégico | Nexum AI",
     description:
       "Llamada gratuita de 45 minutos para implementar IA en tu negocio.",
     images: ["/brand/og-image.jpg"], // TODO: confirmar ruta del og-image en /brand

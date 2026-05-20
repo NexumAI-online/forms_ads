@@ -25,18 +25,18 @@ export const step2Schema = z.object({
       "finance",
       "other",
     ],
-    { message: "Seleccioná una industria" },
+    { message: "Selecciona una industria" },
   ),
 });
 
 export const step3Schema = z.object({
   revenue: z.enum(
     ["less-5k", "5k-15k", "15k-50k", "50k-100k", "more-100k", "no-answer"],
-    { message: "Seleccioná una opción" },
+    { message: "Selecciona una opción" },
   ),
-  areas: z.array(z.string()).min(1, "Seleccioná al menos un área"),
+  areas: z.array(z.string()).min(1, "Selecciona al menos un área"),
   timeline: z.enum(["immediately", "2-4-weeks", "1-3-months", "exploring"], {
-    message: "Seleccioná una opción",
+    message: "Selecciona una opción",
   }),
   context: z.string().max(500, "Máximo 500 caracteres").optional(),
 });

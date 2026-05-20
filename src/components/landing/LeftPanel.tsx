@@ -41,7 +41,7 @@ export function LeftPanel({ compact = false }: { compact?: boolean }) {
             : "text-4xl font-bold leading-[1.1] tracking-tight md:text-5xl lg:text-6xl"
         }
       >
-        Agendá tu <br />
+        Agenda tu <br />
         <span className="brand-gradient-text text-glow-brand">
           Diagnóstico Estratégico
         </span>{" "}
@@ -56,7 +56,7 @@ export function LeftPanel({ compact = false }: { compact?: boolean }) {
             : "mt-6 text-lg leading-relaxed text-text-muted"
         }
       >
-        Descubrí cómo implementar IA en tu negocio en una llamada gratuita de{" "}
+        Descubre cómo implementar IA en tu negocio en una llamada gratuita de{" "}
         <strong className="text-text-primary">45 minutos</strong> con nuestro
         equipo.
       </p>

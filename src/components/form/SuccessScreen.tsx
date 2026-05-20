@@ -26,7 +26,7 @@ export function SuccessScreen() {
       </h2>
 
       <p className="mb-8 text-lg leading-relaxed text-text-muted">
-        Nuestro equipo te va a contactar por{" "}
+        Nuestro equipo te contactará por{" "}
         <strong className="text-text-primary">WhatsApp</strong> en las próximas{" "}
         <strong className="text-text-primary">24 horas</strong> para coordinar
         tu diagnóstico estratégico.
@@ -39,7 +39,7 @@ export function SuccessScreen() {
             className="mt-0.5 flex-shrink-0 text-purple-glitter"
           />
           <p className="text-sm text-text-secondary">
-            Revisá tu email (también el spam, por las dudas)
+            Revisa tu correo (también la carpeta de spam, por si acaso)
           </p>
         </div>
         <div className="flex items-start gap-3">
@@ -48,7 +48,7 @@ export function SuccessScreen() {
             className="mt-0.5 flex-shrink-0 text-purple-glitter"
           />
           <p className="text-sm text-text-secondary">
-            Vas a recibir un WhatsApp del equipo de Nexum AI
+            Recibirás un WhatsApp del equipo de Nexum AI
           </p>
         </div>
         <div className="flex items-start gap-3">

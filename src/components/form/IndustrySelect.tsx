@@ -24,7 +24,7 @@ export function IndustrySelect() {
             )}
             aria-label="Industria"
           >
-            <Select.Value placeholder="Seleccioná tu industria" />
+            <Select.Value placeholder="Selecciona tu industria" />
             <Select.Icon>
               <ChevronDown size={18} className="text-text-muted" />
             </Select.Icon>
