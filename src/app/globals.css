@@ -2,26 +2,113 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Nexum AI — design tokens (dark mode by default).
+ * Brand font is Helvetica Neue; Inter (next/font) is loaded as the
+ * cross-platform fallback via --font-inter in the tailwind fontFamily stack.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #131216;
+  --bg-tertiary: #1a1a1f;
+  --purple-glitter: #8943e3;
+  --highlighter-pink: #f239ff;
+  --text-primary: #ffffff;
+  --text-secondary: #e5e5e7;
+  --text-muted: #a1a1a6;
+  --border-subtle: #2a2a2e;
+  --border-strong: #3f3f46;
+  --error: #ff4d6d;
+  /* Used by the BGPattern mask gradients (only its alpha matters). */
+  --background: #0a0a0a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection {
+    background-color: var(--highlighter-pink);
+    color: #ffffff;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* Signature brand gradient */
+  .brand-gradient {
+    background: linear-gradient(135deg, #8943e3 0%, #f239ff 100%);
+  }
+  .brand-gradient-text {
+    background: linear-gradient(135deg, #8943e3 0%, #f239ff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Soft brand glow for gradient-clipped text (text-shadow can't show through
+     transparent fill, so we use drop-shadow). */
+  .text-glow-brand {
+    filter: drop-shadow(0 0 24px rgba(137, 67, 227, 0.45))
+      drop-shadow(0 0 48px rgba(242, 57, 255, 0.25));
+  }
+}
+
+/* Glow blob that drifts slowly behind the grid background. */
+@keyframes glow-drift {
+  0% {
+    transform: translate(-12%, -8%) scale(1);
+  }
+  33% {
+    transform: translate(55%, 25%) scale(1.25);
+  }
+  66% {
+    transform: translate(15%, 55%) scale(1.05);
+  }
+  100% {
+    transform: translate(-12%, -8%) scale(1);
+  }
+}
+
+@keyframes glow-drift-alt {
+  0% {
+    transform: translate(40%, 60%) scale(1.1);
+  }
+  50% {
+    transform: translate(-15%, 10%) scale(1);
+  }
+  100% {
+    transform: translate(40%, 60%) scale(1.1);
+  }
+}
+
+@layer utilities {
+  .animate-glow-drift {
+    animation: glow-drift 22s ease-in-out infinite;
+  }
+  .animate-glow-drift-alt {
+    animation: glow-drift-alt 28s ease-in-out infinite;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
