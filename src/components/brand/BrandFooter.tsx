@@ -3,7 +3,7 @@ export function BrandFooter({ className }: { className?: string }) {
   return (
     <footer className={className}>
       <p className="text-xs text-text-muted">
-        © {year} Nexum AI · Hecho en Uruguay
+        © {year} Nexum AI
       </p>
     </footer>
   );
